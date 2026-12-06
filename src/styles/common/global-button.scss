@@ -1,0 +1,25 @@
+@use 'mixins' as *;
+@use 'variables' as *;
+
+.button {
+  @include fonts(16px, 20px);
+  /*font-family: $font-secondary;*/
+  display: inline-block;
+  width: 100%;
+  padding: 10px 0;
+  background-color: $basic-black;
+  color: $basic-white;
+  text-transform: uppercase;
+  text-align: center;
+
+  &:hover {
+    background-color: $basic-white;
+    transition: 0.2s;
+  }
+
+  &:active {
+    color: rgba(255, 255, 255, 0.3);
+    background-color: $basic-white;
+    transition: 0.2s;
+  }
+}
