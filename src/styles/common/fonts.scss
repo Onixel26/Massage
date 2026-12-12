@@ -1,2 +1,15 @@
-/* здесь подключите шрифты */
-/* пример: @include font-face("Lato", 400, normal, url("../../fonts/lato/Lato-Regular.woff2") format("woff2")); */
+@use 'mixins' as *;
+
+@include font-face(
+  'Cormorant Garamond',
+  url('../../assets/fonts/cormorant-300.woff2') format('woff2'),
+  300
+);
+@include font-face(
+  'Cormorant Garamond',
+  url('../../assets/fonts/cormorant-500.woff2') format('woff2'),
+  500
+);
+@include font-face('Jost', url('../../assets/fonts/jost-300.woff2') format('woff2'), 300);
+@include font-face('Jost', url('../../assets/fonts/jost-400.woff2') format('woff2'));
+@include font-face('Jost', url('../../assets/fonts/jost-500.woff2') format('woff2'), 500);

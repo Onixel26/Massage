@@ -1,0 +1,11 @@
+@use '../common/variables' as *;
+
+.header__logo-text {
+  color: white;
+  font-family: $font-serif;
+  font-weight: 300;
+  font-size: 22px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
