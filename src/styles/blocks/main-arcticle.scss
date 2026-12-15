@@ -1,0 +1,13 @@
+@use '../common/variables.scss' as *;
+
+.main-article {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+h2 {
+  margin: 0;
+}

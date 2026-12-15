@@ -7,25 +7,51 @@
     <title>Douceur</title>
   </head>
   <body>
-    <div class="header">
-      <a class="header__logo" href="#">
-        <span class="header__logo-text" alt="Логотип студии массажа">Douceur</span>
-      </a>
-      <nav>
-        <a href="#massage">Массаж</a>
-        <a href="#art">Рисование</a>
-        <a href="#about">Обо мне</a>
-        <a href="#contacts">Контакты</a>
+    <header class="main-header">
+      <button class="main-header__burger" type="button" aria-label="Открыть меню">
+        <span class="main-header__burger-line"></span>
+      </button>
+      <a class="main-header__logo" href="#">douceur</a>
+      <button class="main-header__record" type="button">Записаться</button>
+      <nav class="main-nav">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">О нас</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Услуги</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Рисование</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Контакты</a>
+          </li>
+          <li class="main-nav__item">
+            <button class="main-nav__record" type="button">Запись</button>
+          </li>
+        </ul>
       </nav>
-      <a class="btn"></a>
-    </div>
-    <main>
-      <section id="hero"></section>
-      <section id="massage"></section>
-      <section id="art"></section>
-      <section id="about"></section>
-      <section id="contacts"></section>
-    </main>
+    </header>
+    <section class="scene">
+      <div class="layer scene__forest-deep" style="background-image: url(./src/assets/images/deep-forest.webp)"></div>
+      <div class="layer scene__forest-far" style="background-image: url(./src/assets/images/07_Forest.png)"></div>
+      <div class="layer scene__forest-mid" style="background-image: url(./src/assets/images/06_Forest.png)"></div>
+      <div class="layer scene__particles-top" style="background-image: url(./src/assets/images/05_Particles.png)"></div>
+      <div class="layer scene__forest-near" style="background-image: url(./src/assets/images/04_Forest.png)"></div>
+      <div class="layer scene__particles-glow" style="background-image: url(./src/assets/images/03_Particles.png)"></div>
+      <div class="layer scene__bushes" style="background-image: url(./src/assets/images/02_Bushes.png)"></div>
+      <div class="scene__hero">
+        <div class="scene__caption">Студия массажа в Уфе</div>
+        <div class="scene__title">Douceur</div>
+      </div>
+    </section>
+    <article class="main-article">
+      <div class="main-article__content">
+        <h2 class="main-article__header">test</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt ratione obcaecati architecto laudantium aliquam nam ipsa dicta necessitatibus odit consectetur, perspiciatis, aperiam reprehenderit in recusandae quos beatae cumque laboriosam ad.</p>
+      </div>
+    </article>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
