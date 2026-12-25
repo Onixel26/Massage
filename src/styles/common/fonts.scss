@@ -1,8 +1,8 @@
 @use 'mixins' as *;
 
-@include font-face('Cormorant Garamond', url('../../assets/fonts/cormorant-garamond-v21-cyrillic_latin-300.woff2') format('woff2'), 300);
-@include font-face('Cormorant Garamond', url('../../assets/fonts/cormorant-garamond-v21-cyrillic_latin-regular.woff2') format('woff2'), 400);
-@include font-face('Cormorant Garamond', url('../../assets/fonts/cormorant-garamond-v21-cyrillic_latin-500.woff2') format('woff2'), 500);
+@include font-face('Cormorant Garamond', url('../../assets/fonts/cormorant-garamond-300.woff2') format('woff2'), 300);
+@include font-face('Cormorant Garamond', url('../../assets/fonts/cormorant-garamond-400.woff2') format('woff2'), 400);
+@include font-face('Cormorant Garamond', url('../../assets/fonts/cormorant-garamond-500.woff2') format('woff2'), 500);
 @include font-face('Jost', url('../../assets/fonts/jost-300.woff2') format('woff2'), 300);
 @include font-face('Jost', url('../../assets/fonts/jost-400.woff2') format('woff2'));
 @include font-face('Jost', url('../../assets/fonts/jost-500.woff2') format('woff2'), 500);

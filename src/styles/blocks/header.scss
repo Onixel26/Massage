@@ -1,10 +1,50 @@
 @use '../common/variables' as *;
 
-:root {
-  --index: calc(1vw + 1vh);
-}
-
 .main-header {
   position: fixed;
-  z-index: 100;
+  inset: 0;
+  z-index: 30;
+}
+
+.main-header__burger {
+  justify-self: start;
+  height: 24px;
+  width: 24px;
+  background: transparent;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0;
+}
+
+.main-header__burger-line {
+  display: block;
+  width: 100%;
+  background-color: var(--text-primary);
+  height: 2px;
+}
+
+.main-header__record {
+  justify-self: end;
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid rgba(227, 237, 247, 0.4);
+  font-size: var(--font-s);
+}
+
+.main-header__bar {
+  padding: 10px 16px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  background: var(--color-primary);
+  backdrop-filter: blur(6px);
+}
+
+.main-header__logo {
+  font-family: var(--font-display);
+  text-align: center;
+  color: var(--text-primary);
+  text-transform: capitalize;
 }

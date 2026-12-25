@@ -1,8 +1,23 @@
+@use 'sass:math';
+
+@function fluid($min, $max, $min-vw: 320, $max-vw: 1200, $root: 16) {
+  $slope: math.div($max - $min, $max-vw - $min-vw) * 100;
+  /* рост шрифта делю на растяжку окна, умножаю на 100, т.к. vw — это сотая доля. Получаю скорость роста */
+  $offset: math.div($min - $slope * math.div($min-vw, 100), $root);
+  /* root - перевод пикселей в rem, offset - начальная точка, slope - передвижение*/
+  @return clamp(#{$min}px, calc(#{$offset}rem + #{$slope}vw), #{$max}px);
+}
+
 @mixin reset-list {
   padding-left: 0;
   margin-top: 0;
   margin-bottom: 0;
   list-style: none;
+}
+
+@mixin reset-heading($text-margin-bottom) {
+  margin-top: 0;
+  margin-bottom: $text-margin-bottom;
 }
 
 @mixin margin-text($text-margin-bottom) {

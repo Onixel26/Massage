@@ -1,10 +1,27 @@
+@use 'mixins' as *;
+
+:root {
+  --font-xs: 13px;
+  --font-s: 14px;
+  --font-m: #{fluid(16, 18)};
+  --font-l: #{fluid(22, 32)};
+  --font-xl: #{fluid(30, 48)};
+  --font-hero: #{fluid(40, 96)};
+  --font-display: 'Garamont', 'Times New Roman', serif;
+  --font-body: 'Jost', 'Arial', sans-serif;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-primary: #11192c;
+  --color-header-bg: #11192c; 
+  --color-header-line: rgba(245, 242, 236, 0.2); 
+  --text-primary: #e3edf7;
+  --text-secondary: #22344f;
+}
+
 /* цвета */
 $basic-white: #ffffff;
 $basic-black: #000000;
-
-/* шрифты */
-/*$font-secondary: "Oswald", "Arial", sans-serif; */
-$font-serif: 'Cormorant Garamond', Georgia, serif;
+$background-color: #11192c;
 
 /* Мейн брейкпоинты макета */
 $width-mobile: 320px;

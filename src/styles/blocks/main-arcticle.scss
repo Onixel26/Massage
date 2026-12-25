@@ -1,9 +1,7 @@
 @use '../common/variables.scss' as *;
 
 .main-article {
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
+  background-color: $background-color;
   min-height: 100vh;
   position: relative;
 }
