@@ -7,17 +7,10 @@
   left: 0;
   right: 0;
   z-index: 30;
-  //background-color: $background-color;
 }
 
 .main-nav__list {
   @include reset-list;
   display: grid;
   grid-template-columns: 1fr;
-  display: none;
-}
-
-.main-header__bar {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
 }

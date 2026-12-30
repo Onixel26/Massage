@@ -7,14 +7,13 @@ html {
 
 body {
   font-family: var(--font-body);
-  background-color: $basic-white;
   font-size: var(--font-m);
-  line-height: 18px;
+  line-height: 1.2;
   font-weight: 400;
   width: 100%;
   position: relative;
   margin: 0;
-  color: $basic-black;
+  color: var(--color-black);
   background-color: #defdfd; //#11192c; буду думать
 }
 

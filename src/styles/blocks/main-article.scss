@@ -1,11 +1,7 @@
 @use '../common/variables.scss' as *;
 
 .main-article {
-  background-color: $background-color;
+  background-color: var(--color-primary);
   min-height: 100vh;
   position: relative;
-}
-
-h2 {
-  margin: 0;
 }
